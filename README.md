@@ -1,6 +1,5 @@
 # Electronics-Store-Application
 
-##Overview
 An electronics store application developed independently in 2025 as my final Computer Science project at Liceul Tehnologic INFOEL, Bistrița, Romania.
 
 The project was designed to simulate the functionality of a real-world electronics store, including user account management, product browsing, shopping baskets and simulated purchases.
