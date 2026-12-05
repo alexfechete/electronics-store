@@ -1,4 +1,4 @@
-# Electronics-Store-Application
+# Electronics Store Application
 
 An electronics store application developed independently in 2025 as my final Computer Science project at Liceul Tehnologic INFOEL, Bistrița, Romania.
 
@@ -27,7 +27,6 @@ The project was designed to simulate the functionality of a real-world electroni
 - SQL
 - C#
 - Microsoft SQL Server LocalDB
-- Database integration
 
 ## Project Objectives
 - Develop a functional electronics store application.
@@ -38,7 +37,16 @@ The project was designed to simulate the functionality of a real-world electroni
 ## Development
 This project was developed entirely independently as part of my Computer Science education.
 
-# Repository Status
+## Application Language
+The application interface is in Romanian, as the project was originally developed as part of my secondary school Computer Science education.
+The repository documentation is provided in English for accessibility.
+
+## Known Limitations
+- The application uses .NET Framework 4.7.2 and is designed for Windows.
+- Microsoft SQL Server LocalDB is required for database functionality.
+- The original implementation is preserved as an educational project and is not intended for production use.
+
+## Repository Status
 This repository contains the final version of my Computer Science Atestat project, completed independently in 2025 and awarded a grade of 10/10.
 The original source code has been preserved to demonstrate my software development skills prior to beginning my university studies.
 This application was developed for educational purposes and is not intended for commercial or production use.
