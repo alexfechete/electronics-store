@@ -13,6 +13,11 @@ The project was designed to simulate the functionality of a real-world electroni
 - Product quantity management
 - Product filtering by category and brand
 - Persistent database storage
+- Simulated purchases based on available account balances
+- Insufficient funds validation
+- Delivery company selection
+- Administration interface
+- Product and delivery price management
 
 ## Technologies Used
 - Microsoft Visual Studio
@@ -20,7 +25,8 @@ The project was designed to simulate the functionality of a real-world electroni
 - .NET Framework 4.7.2
 - ADO.NET
 - SQL
-- 
+- C#
+- Microsoft SQL Server LocalDB
 - Database integration
 
 ## Project Objectives
