@@ -33,7 +33,9 @@ The project was designed to simulate the functionality of a real-world electroni
 This project was developed entirely independently as part of my Computer Science education.
 
 # Repository Status
-This repository contains an earlier recovered version of the original project. The finalised version will be uploaded once it becomes available.
+This repository contains the final version of my Computer Science Atestat project, completed independently in 2025 and awarded a grade of 10/10.
+The original source code has been preserved to demonstrate my software development skills prior to beginning my university studies.
+This application was developed for educational purposes and is not intended for commercial or production use.
 
 ## Author
 Alexandru Fechete  
